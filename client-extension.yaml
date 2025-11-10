@@ -1,0 +1,13 @@
+assemble:
+    - from: build/static
+      into: static
+calendar-cx-js-import-maps-entry:
+    bareSpecifier: CalendarCX
+    name: Calendar CX JS Import Maps Entry
+    type: jsImportMapsEntry
+    url: assets/index-*.js
+calendar-cx-global-css:
+    name: Calendar CX Global CSS
+    scope: company
+    type: globalCSS
+    url: assets/index-*.css    

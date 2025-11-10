@@ -1,0 +1,34 @@
+{
+  "name": "liferay-calendar-cx",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@clayui/button": "^3.144.1",
+    "@clayui/modal": "^3.151.0",
+    "moment": "^2.30.1",
+    "react": "18.2.0",
+    "react-big-calendar": "^1.19.4",
+    "react-dom": "18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^6.1.1"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "homepage": "https://fabian-bouche-liferay.github.io/calendar-cx/",
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
